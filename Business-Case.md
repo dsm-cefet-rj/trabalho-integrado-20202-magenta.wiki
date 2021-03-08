@@ -21,7 +21,7 @@ Considerações para realizar o cálculo do VPL do projeto:
 
    [- Tabela com os resultados](https://docs.google.com/spreadsheets/d/10TcJg7kH6QcM8pPn51pkdLqUlgkzEiyVahI1JgqMZBk/edit?usp=sharing)
 
-## 2. Periódo de Retorno
+## 2. Período de Retorno
 O projeto não terá retorno dentro da projeção de 24 meses, pelo contrário,  terninará seus 2 primeiros anos com um déficit de mais de 130 mil reais.
 
 ## 3. Índice Benefício-Custo
