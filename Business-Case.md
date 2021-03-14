@@ -10,8 +10,8 @@ Considerações para realizar o cálculo do VPL do projeto:
     - Aqui foi utilizado o dado de ganho médio com propaganda por pessoas; 
     - Aplicando os dados do Google ADs, obtivemos um custo maior para a aquisição de cliente;
    [- Resultado de orçamentos - Google ADS](https://ads.google.com/intl/pt-BR_br/home/pricing/)
-      Utilizamos um site parecido para obter o orçamento, obtivemos cerca de 1.160 a 2.620 cliques. No entanto, para realizar os cálculos
-      aplicamos uma taxa de conversão de 10% sobre a média da expectativa de cliques.
+      Utilizamos um site parecido para obter o orçamento, obtivemos cerca de 1.160 a 2.620 cliques. 
+      No entanto, para realizar os cálculos aplicamos uma taxa de conversão de 10% sobre a média da expectativa de cliques.
 
 - Cálculo do ganho sem Churn Rate, tendo em vista o ganho médio aplicado com propagandas em apps no Brasil e uma mensalidade de 10 reais para a utilização da aplicação desenvolvida;
    [- Ganho médio aplicado com propagandas em app](https://emalta.com.br/quanto-se-pode-ganhar-criando-apps/#:~:text=Quando%20o%20usuário%20compra%20um,algo%20em%20torno%20de%2030%25)
