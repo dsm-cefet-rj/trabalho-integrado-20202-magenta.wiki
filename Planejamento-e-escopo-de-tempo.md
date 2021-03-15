@@ -1,5 +1,5 @@
 # Estrutura analítica do Projeto
-   ![EAP](https://drive.google.com/file/d/1dMCuVZWcmsKiKmJGf9_oMRJzwl-NdcTP/view?usp=drivesdk)
+![EAP](https://drive.google.com/file/d/1dMCuVZWcmsKiKmJGf9_oMRJzwl-NdcTP/view?usp=drivesdk)
 
 
 # Cronograma do projeto
