@@ -11,9 +11,9 @@
 | Documentação do projeto             |  | 7 dias  | 09/03/2021 | 16/03/2021 |
 | **Desenvolvimento de Software**         |  | 35 dias | 09/03/2021 | 04/05/2021 |
 | Prototipagem                        |  | 7 dias  | 16/03/2021 | 23/03/2021 |
-| Análise e priorização de requisitos |  | 7 dias  | 23/03/2021 | 06/04/2021 |
-| Codificação Front-End               |  | 7 dias  | 06/04/2021 | 20/04/2021 |
-| Codificação Back-End                |  | 7 dias  | 20/04/2021 | 27/04/2021 |
+| Análise e priorização de requisitos |  | 7 dias  | 23/03/2021 | 30/03/2021 |
+| Codificação Front-End               |  | 14 dias  | 30/03/2021 | 13/04/2021 |
+| Codificação Back-End                |  | 14 dias  | 13/04/2021 | 27/04/2021 |
 | Documentação do sistema             |  | 7 dias  | 27/04/2021 | 04/05/2021 |
 | **Revisão de software**                 |  | 21 dias | 04/05/2021 | 04/05/2021 |
 | Testes                              |  | 7 dias  | 04/05/2021 | 18/05/2021 |
