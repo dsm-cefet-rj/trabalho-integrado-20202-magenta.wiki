@@ -4,7 +4,7 @@
 |-------------------------------------|--|---------|------------|------------|
 | **Cronograma**                      |  |**Duração**|**Início**     | **fim**        |
 | **Planejamento**                      |  | 35 dias | 09/02/2021 | 16/03/2021 |
-| Brainstormin de ideias              |  | 7 dias  | 09/02/2021 | 16/02/2021 |
+| Brainstorming de ideias              |  | 7 dias  | 09/02/2021 | 16/02/2021 |
 | Especificação de requisitos         |  | 7 dias  | 16/02/2021 | 23/02/2021 |
 | Elaboração de Business Case         |  | 7 dias  | 23/02/2021 | 02/03/2021 |
 | Avalição de viabilidade do projeto  |  | 7 dias  | 02/03/2021 | 09/03/2021 |
