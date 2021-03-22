@@ -1,6 +1,6 @@
 # Cronograma
 
-| **Projeto: Permuta de horas **          |  |         |            |            |
+| **Projeto: Permuta de horas**          |  |         |            |            |
 |-------------------------------------|--|---------|------------|------------|
 | **Cronograma**                      |  |**Duração**|**Início**     | **fim**        |
 | **Planejamento**                      |  | 35 dias | 09/02/2021 | 16/03/2021 |
