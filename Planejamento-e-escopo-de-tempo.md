@@ -20,7 +20,7 @@
 | Correção de bugs                    |  | 7 dias  | 18/05/2021 | 25/05/2021 |
 | Relatório                           |  | 7 dias  | 25/05/2021 | 03/06/2021 |
 | **Entregas**                            |  | 11 dias | 25/05/2021 | 01/06/2021 |
-| Relatório de usuário                |  | 7 dias  | 01/06/2021 | 03/06/2021 |
+| Documentação de usuário                |  | 7 dias  | 01/06/2021 | 03/06/2021 |
 | Aceitação final                     |  | 2 dias  | 03/06/2021 | 03/06/2021 |
 | Entrega do projeto                  |  | 1 dia   | 03/06/2021 | 03/06/2021 |
 
