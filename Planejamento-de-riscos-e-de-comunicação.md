@@ -4,4 +4,4 @@
 
 ## Plano de riscos
 
-<img src="https://github.com/pedrolangelo/teste/blob/main/wiki_images/Screenshot_59.png" />
+<img src="https://github.com/pedrolangelo/teste/blob/main/wiki_images/Screenshot_61.png" />
