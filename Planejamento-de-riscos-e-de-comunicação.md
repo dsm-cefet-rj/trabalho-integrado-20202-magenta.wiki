@@ -1,6 +1,6 @@
 ## Plano de comunicação
 
-<img src="https://github.com/pedrolangelo/teste/blob/main/wiki_images/Screenshot_58.png" />
+<img src="https://github.com/pedrolangelo/teste/blob/main/wiki_images/Screenshot_76.png" />
 
 ## Plano de riscos
 
