@@ -6,4 +6,5 @@
 
 [Cronograma alternativo](https://docs.google.com/spreadsheets/d/1TA9N7j1enEb19ZsDHM03cL27KvPTo0qiuAzLhRxVDTo/edit?usp=sharing)
 
+#  Valor Agregado e os Índices de Desempenho de Prazo e Custos
 [Cálculo dos índices](https://docs.google.com/spreadsheets/d/1IfEBCwK83PZTGAg_U6g9r8mEufrLeN-nADv-uuTpHXU/edit?usp=sharing)
