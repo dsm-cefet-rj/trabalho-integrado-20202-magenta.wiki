@@ -8,3 +8,6 @@
 
 #  Valor Agregado e os Índices de Desempenho de Prazo e Custos
 [Cálculo dos índices](https://docs.google.com/spreadsheets/d/1IfEBCwK83PZTGAg_U6g9r8mEufrLeN-nADv-uuTpHXU/edit?usp=sharing)
+
+[Planilha de horas trabalhadas](https://docs.google.com/spreadsheets/d/1RiIlJqWja-xK3vPkn6KcLbJFqmcHFE9QDIVZy8nVL8g/edit?usp=sharing)
+
