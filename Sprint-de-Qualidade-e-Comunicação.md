@@ -1,6 +1,6 @@
 ## Report de qualidade
 
-![](https://cdn.discordapp.com/attachments/763132830603411456/836360959265996810/unknown.png)
+![](https://media.discordapp.net/attachments/763132830603411456/836362499708026930/unknown.png?width=676&height=542)
 
 ## Report de comunicação
 
