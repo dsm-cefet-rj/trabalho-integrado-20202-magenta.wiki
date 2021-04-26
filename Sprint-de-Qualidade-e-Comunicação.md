@@ -1,1 +1,1 @@
-Srint de Qualidade: https://docs.google.com/spreadsheets/d/1RiIlJqWja-xK3vPkn6KcLbJFqmcHFE9QDIVZy8nVL8g/edit#gid=1952368985
+Sprint de Qualidade: https://docs.google.com/spreadsheets/d/1RiIlJqWja-xK3vPkn6KcLbJFqmcHFE9QDIVZy8nVL8g/edit#gid=1952368985
