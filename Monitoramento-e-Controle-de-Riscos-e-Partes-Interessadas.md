@@ -1,4 +1,4 @@
-# Monitoramento de riscos
+# Monitoramento e controle de riscos
 ### Riscos:
 1. Saída de algum membro;
 2. Não conseguir arrumar o front-end e ajustar o back-end;
