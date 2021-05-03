@@ -8,3 +8,6 @@
 1. Reorganização dos membros do grupo para suprir as demandas de tarefas;
 2. Priorização das funcionalidades para  trazer o projeto o mais perto possível de um MVP e assim abordar os bugs dos tópicos restantes;
 3. Buscar dentro de duas semanas por em dia todas as tarefas em atraso.
+
+# Monitoramento e controle de partes interessadas 
+![Partes interessadas](https://drive.google.com/drive/u/0/folders/1dr6sDodM-NiBHVUPpHuC1r_d-sKZXpV6)
