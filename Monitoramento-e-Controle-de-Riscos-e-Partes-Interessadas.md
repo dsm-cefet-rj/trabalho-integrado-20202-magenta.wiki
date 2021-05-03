@@ -1,5 +1,5 @@
 # Monitoramento e controle de riscos
-### Riscos:
+### Riscos e Mitigação:
 ![](https://cdn.discordapp.com/attachments/454348266566320129/838903319799660635/unknown.png)
 
 # Monitoramento e controle de partes interessadas 
