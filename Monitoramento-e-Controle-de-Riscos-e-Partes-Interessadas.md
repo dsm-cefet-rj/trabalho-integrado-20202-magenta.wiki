@@ -11,3 +11,6 @@
 
 # Monitoramento e controle de partes interessadas 
 [![Whats-App-Image-2021-05-02-at-11-08-03-PM.jpg](https://i.postimg.cc/bNjvqcGS/Whats-App-Image-2021-05-02-at-11-08-03-PM.jpg)](https://postimg.cc/V5DwFhWz)
+
+# Status report(atualizado)
+[Status report](https://docs.google.com/spreadsheets/d/1VMUQk9gO31t0ZZuPL7FYMiikCrm2tt1NA6dyG4skdkM/edit?usp=sharing)
