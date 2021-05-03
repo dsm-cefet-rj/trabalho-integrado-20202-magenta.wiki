@@ -10,4 +10,4 @@
 3. Buscar dentro de duas semanas por em dia todas as tarefas em atraso.
 
 # Monitoramento e controle de partes interessadas 
-![](https://postimg.cc/V5DwFhWz)
+[![Whats-App-Image-2021-05-02-at-11-08-03-PM.jpg](https://i.postimg.cc/bNjvqcGS/Whats-App-Image-2021-05-02-at-11-08-03-PM.jpg)](https://postimg.cc/V5DwFhWz)
